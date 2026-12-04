@@ -1,0 +1,59 @@
+{
+  "data_root": "..\\..\\analiz dannıh lessonlar\\lesson5-augmentations-main\\data",
+  "sizes": [
+    256
+  ],
+  "selection_split": "val",
+  "epochs": 5,
+  "batch_size": 8,
+  "lr": 0.001,
+  "device": "cpu",
+  "threads": 2,
+  "seed": 7,
+  "no_pretrained": false,
+  "classes": [
+    "Гароу",
+    "Генос",
+    "Сайтама",
+    "Соник",
+    "Татсумаки",
+    "Фубуки"
+  ],
+  "train_images": 144,
+  "test_images": 600,
+  "selection_images": 36,
+  "test_loss": 1.2552751624285399,
+  "test_accuracy": 0.6366666666666667,
+  "weights": "weights/best_resnet18_256.pth",
+  "command": "python trainer.py --data-root \"..\\..\\analiz dannıh lessonlar\\lesson5-augmentations-main\\data\" --sizes 256 --selection-split val --epochs 5 --batch-size 8 --lr 0.001 --device cpu --threads 2 --seed 7",
+  "history": {
+    "train_losses": [
+      1.4055518640412226,
+      1.105822761853536,
+      0.7752519754899873,
+      0.5057321584059132,
+      0.5729162339121103
+    ],
+    "train_accs": [
+      0.4583333333333333,
+      0.6458333333333334,
+      0.7847222222222222,
+      0.8472222222222222,
+      0.8333333333333334
+    ],
+    "test_losses": [
+      53.99304140607337,
+      9.029627727137653,
+      1.574228631125556,
+      1.3891529772016737,
+      1.054766919877794
+    ],
+    "test_accs": [
+      0.2222222222222222,
+      0.3333333333333333,
+      0.6666666666666666,
+      0.5555555555555556,
+      0.7222222222222222
+    ]
+  }
+}

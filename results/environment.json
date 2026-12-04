@@ -1,0 +1,20 @@
+{
+  "system": "Windows-10-10.0.19045-SP0",
+  "torch": "2.15.0+cpu",
+  "torch_cuda_build": null,
+  "cuda_available": false,
+  "cuda_device": null,
+  "ort": "1.32.0",
+  "ort_providers": [
+    "AzureExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "ort_error": null,
+  "torch_tensorrt": null,
+  "torch_tensorrt_error": "ModuleNotFoundError: No module named 'torch_tensorrt'",
+  "cpu": "Intel(R) Core(TM) i7-6500U CPU @ 2.50GHz",
+  "display_adapters": [
+    "Intel(R) HD Graphics 520"
+  ],
+  "nvidia_smi": null
+}
